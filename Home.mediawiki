@@ -1,3 +1,18 @@
 Welcome to the jo wiki!
 
+some comments on related projects.
+
 * [[comments on naruhodo]] on https://github.com/superkerokero/naruhodo
+
+I searched for ontology of Japanese language. I found that
+
+https://github.com/wikipedia-ontology is wrongly named as "Japanese Wikipedia Ontology ", though the phrase "Learning a Large Scale of Ontology from Japanese Wikipedia" is very right.
+"Ontology-Based Natural Language Parser for E-Marketplaces"(DOI: 10.1007/11504894_39) utilizes ontology of commodities, rather than that of the "natural language".
+WordNet or Japanese WordNet are not of the English language or Japanese language.
+Hence, this repository is dedicate to ontology of Japanese language(Japanese ontology).
+
+The should-be meaning of "Japanese Ontology"
+
+
+As for "Ontology-Based Natural Language Parser for E-Marketplaces", with both the ontology of commodities and the meta-ontology of commodities(i.e. the ontology of the English language in this case), the messages found in the market places can be better understood.
+

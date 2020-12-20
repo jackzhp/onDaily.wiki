@@ -1,0 +1,2 @@
+It should be another perspective of Japanese grammar(https://en.wikipedia.org/wiki/Japanese_grammar) or dictionary, but in a formal way. we can say it is the rules of the Japanese language. So the database should contain entities such as phonetic stuff, character(word), phrase, pattern, and the meaning of each entity. The pattern describes the ontological relation between other entities, though I have not choose how to represent each item(entity or relation).
+

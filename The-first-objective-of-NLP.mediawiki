@@ -2,7 +2,7 @@ I would say the first basic objective of NLP is to correctly associate every ele
 
 For example, the first basic objective when dealing with "植物学上の特徴" is to associate every element in the phrase/sentences with the items of [[Japanese ontology]].
  
-For examples,
+Suppose the Japanese ontology database has the following items.
 
 # pattern AのB: describes belonging relation: B belongs to A, A possesses B.
 # patern Aの: の terminates a setence, and the meaning of it in such cases.
@@ -16,9 +16,8 @@ For examples,
 # の: of possion.
 # 植物: plants
 
-Once this project is substantial
-
-As for the Japanese wikipedia, Japanese sentences(paragraphs) on Japanese wikipedia would the great material for marking with this ontology database. Then for example the phrase "植物学上の特徴"(from https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%B3%E3%82%B4) would be marked with ontology items: some of its words(if not every word) are associated with their corresponding ontology items.
+Then as the the above mentioned phrase, the first basic objective of NLP should be to produce the following results.
+A powerful processor should be able to associate every element in the phrase to one or more items in the Japanese ontology database.
 
 * 植物 is not needed to be associated with anything, though we can associated it to #11.
 * 学 to be associated with not#8

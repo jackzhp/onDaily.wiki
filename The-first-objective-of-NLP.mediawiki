@@ -6,8 +6,8 @@ It should be another perspective of Japanese grammar(https://en.wikipedia.org/wi
 
 For examples,
 
-pattern AのB: describes belonging relation: B belongs to A, A possesses B.
-patern Aの: の terminates a setence, and the meaning of it in such cases.
+# pattern AのB: describes belonging relation: B belongs to A, A possesses B.
+# patern Aの: の terminates a setence, and the meaning of it in such cases.
 Aの上で: means on the top of A
 pattern A上: in the field of A
 A上のB: means B is a property or (properties) of the topic, and B is in the field A

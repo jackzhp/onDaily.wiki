@@ -2,7 +2,7 @@ Welcome to the jo wiki!
 
 Why this repository?
 
-In order to achieve the first basic object of NLP for Japanese, we need a Japanese ontology database. 
+In order to achieve the [[first objective of NLP]] for Japanese, we need a Japanese ontology database. 
 This data base is the formalization of Japanese grammar(https://en.wikipedia.org/wiki/Japanese_grammar) and more.
 
 Some comments on related projects.

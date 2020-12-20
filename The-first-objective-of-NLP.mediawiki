@@ -18,6 +18,8 @@ Suppose the Japanese ontology database has the following items.
 
 Then as the the above mentioned phrase, the first basic objective of NLP should be to produce the following results.
 A powerful processor should be able to associate every element in the phrase to one or more items in the Japanese ontology database.
+Only when this is achieved can we say the process can understand Japanese.
+
 
 * 植物 is not needed to be associated with anything, though we can associated it to #11.
 * 学 to be associated with not#8
@@ -27,4 +29,4 @@ A powerful processor should be able to associate every element in the phrase to 
 * 特徴 to be associated with #7
 * and the whole phrase to be associated with #5 with A="植物学", B="特徴", topic="林檎"
 
-With this huge set of marking, the characteristics of the Japanese language would be fully covered. And with the knowledge of this coverage, then any other Japanese sentence not in this set could be well understood.
+Only after this is achieved, we can start to extract knowledge embedded in Japanese text, such as the work by project https://github.com/wikipedia-ontology whose name -- "Japanese Wikipedia Ontology" -- is misleading, though the phrase "Learning a Large Scale of Ontology from Japanese Wikipedia" is very right. My point is that we can learn the large scale of ontology from Japanese wikipedia only after we are able to analyze Japanese sentences(to associate every element of Japanese sentences with one or more Japanese ontology items).

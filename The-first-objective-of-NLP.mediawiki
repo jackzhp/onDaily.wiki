@@ -25,8 +25,9 @@ As for the Japanese wikipedia, Japanese sentences(paragraphs) on Japanese wikipe
 * 植物 is not needed to be associated with anything, though we can associated it to #11.
 * 学 to be associated with not#8
 * 植物学 to be associated with #6 and #9 with A="植物"
-上 to be associated with #4 with A="植物学", and not#3
-の to be associated with #10 and #1, and A="林檎",B="特徴", and not#2
-特徴 to be associated with #7
-and the whole phrase to be associated with #5 with A="植物学", B="特徴", topic="林檎"
-With this huge set of marking, the characteristics of the Japanese language would be fully covered. And with the knowledge of this coverage, then any other Japanese setence not in this set could be well understood.
+* 上 to be associated with #4 with A="植物学", and not#3
+* の to be associated with #10 and #1, and A="林檎",B="特徴", and not#2
+* 特徴 to be associated with #7
+* and the whole phrase to be associated with #5 with A="植物学", B="特徴", topic="林檎"
+
+With this huge set of marking, the characteristics of the Japanese language would be fully covered. And with the knowledge of this coverage, then any other Japanese sentence not in this set could be well understood.

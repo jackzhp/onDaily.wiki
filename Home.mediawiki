@@ -8,7 +8,7 @@ This data base is the formalization of Japanese grammar(https://en.wikipedia.org
 Some comments on related projects.
 
 * [[comments on naruhodo]] on https://github.com/superkerokero/naruhodo
-* https://github.com/wikipedia-ontology is wrongly named as "Japanese Wikipedia Ontology ", though the phrase "Learning a Large Scale of Ontology from Japanese Wikipedia" is very right.
+* https://github.com/wikipedia-ontology is wrongly named as "Japanese Wikipedia Ontology ", though the phrase "Learning a Large Scale of Ontology from Japanese Wikipedia" is very right. (Sorry, only after 2 days later, I realized that for any natural language such as Japanese, they can not exist without get involved in the fields that they are describing. As a tool(language) to describe the fields, this tool can not be independent from the fields, at least for some fields such as the common daily life fields.)
 * "Ontology-Based Natural Language Parser for E-Marketplaces"(DOI: 10.1007/11504894_39) utilizes ontology of commodities, rather than that of the "natural language".
 * WordNet or Japanese WordNet are not of the English language or Japanese language, but of many other subject.
 

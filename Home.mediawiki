@@ -12,6 +12,7 @@ Some comments on related projects.
 ::: 2 days later, I realized that for any natural language such as Japanese, they can not exist without get involved in the fields that they are describing. As a tool(language) to describe the fields, this tool can not be independent from the fields, at least for some fields such as the common daily life fields.
 ::: then I found that anyway, those fields should be represented independent from any natural language. Instead should be represented with a formal language such as mathematics. Then we can have different natural language to describe those fields in their own ways.
 ::: the essential field is the daily life of human beings on the earth 
+::: entities(beings) are defined by their relationship. A entity is defined by its relationship with other entities. It is not appropriate to deem a relationship as a property.
 * "Ontology-Based Natural Language Parser for E-Marketplaces"(DOI: 10.1007/11504894_39) utilizes ontology of commodities, rather than that of the "natural language".
 * WordNet or Japanese WordNet are not of the English language or Japanese language, but of many other subject.
 

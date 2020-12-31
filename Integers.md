@@ -12,6 +12,10 @@ For all normalized stuff, computer should be able to deal with them.
 
 
 
+and to discuss the problem 1+2+...+100=?
+and to discuss different method to do multiplication: Karatsuba multiplication, Toom–Cook multiplication, etc.
+
+
 
 
 what is integer?

@@ -1,5 +1,7 @@
-I would say the first basic objective of NLP is to correctly associate every element of the being process language material with the items of the ontology of the language. 
+I would say the first basic objective of NLP is to correctly associate every element of the being process language material with the items of the ontology of the language. While the aim of this project is beyond that, is on daily life stuff. When a paragraph text of Japanese is really understood, it means not only Japanese ontological items are identified, but also the daily life stuff ontological items are used.
 
+
+As for the language itself, 
 For example, the first basic objective when dealing with "植物学上の特徴" is to associate every element in the phrase/sentences with the items of [[Japanese ontology]].
  
 Suppose the Japanese ontology database has the following items.

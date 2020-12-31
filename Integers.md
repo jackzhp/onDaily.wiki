@@ -4,7 +4,7 @@ ClassInteger:  next, previous, isEven, isOdd, isPrime
 EntityInteger: 
 
 Number system: binary, decimal, octal, etc.
-IntegerAdd, IntegerSub, IntegerMultiply, IntegerDivide, IntegerMod, IntegerPower
+IntegerAdd, IntegerSub, IntegerMultiply, IntegerDivide, IntegerMod, IntegerPower, ReverseOperation
 
 
 

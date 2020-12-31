@@ -1,6 +1,6 @@
 why this?
 
-# reason 1 as mentioned in "[[The first object of NLP]]" page.
+# reason 1 as mentioned in "[[The first objective of NLP]]" page.
 # human understands computer's language, so we can instruct a computer to do whatever we want.
 This is aimed to ask a computer to understand human's language through knowledge graph or some kind of knowledge representation as an intermediate. why not to ask the computer to understand human's language directly but through a normalized knowledge representation? If we ask the computer to understand a human's language, we have no idea whether the computer really understands it. With the unambiguous normalized knowledge representation, we hope both computer and human can understand. And we, as human being, can ask the computer to output the knowledge representation, so we can check whether the computer really understand the human's language. 
 
